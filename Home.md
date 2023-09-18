@@ -13,4 +13,14 @@ Primeiramene, colocamos o "fun main(){}" para dar inicio ao programa, dessa form
 
           val resultado = when (dia) { }
 
+// logo depois, colocamos os numeros que serao os resultados, um por um e claro colocamos o texto que sera exibido de acordo com o resultado, dessa forma;
+
+     1 -> "o primeiro dia da semana é domingo"
+     2 -> "o segundo dia da semana é segunda"
+     3 -> "o terceiro dia da semana é terça"
+     4 -> "o quarto dia da semanada é quarta"
+     5 -> "o quinto numero da semana é quinta"
+     6 -> "o sexto dia da semana é sexta"
+     7 -> "o setimo dia da semana é sabado"
+     else -> "Dia invalido. Coloque um numero de 1 a 7."
 
