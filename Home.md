@@ -5,10 +5,15 @@ Primeiramene, colocamos o "fun main(){}" para dar inicio ao programa, dessa form
 
 
 
-fun main(){
-  println("digite um numero de 1 a 7");
-  var num1=readLine ()!!;
-  var dia=num1.toInt();
+
+
+
+
+
+            fun main(){
+            println("digite um numero de 1 a 7");
+            var num1=readLine ()!!;
+            var dia=num1.toInt();
 
 
 
